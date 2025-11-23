@@ -1,0 +1,21 @@
+body{
+    text-align: center;
+    background-color: hsl(54, 45%, 74%);
+    
+}
+img{
+    border: 0 solid;
+}
+h1{
+    color: rgb(126, 50, 5);
+    font-size: 45px;
+}
+button{
+    padding-left: 13pc;
+    padding-right: 15pc;
+    padding-top: 1pc;
+    padding-bottom: 1pc;
+    border: 1px solid;
+    border-radius: 10px;
+    background-color: rgb(241, 169, 86);
+}

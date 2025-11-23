@@ -1,0 +1,94 @@
+/*  */
+body{
+    margin: 0;
+    height: 100vh;
+
+    /* l'image est injectée ici */
+    background: url("https://img.freepik.com/photos-premium/belle-illustration-pixel-art-paysage-urbain-nuit-ciel-est-sombre-etoile-ville-est-eclairee-par-lumieres-batiments_14117-266862.jpg") no-repeat center center;
+    background-size: cover;
+}
+
+
+
+#timer{
+    display: flex;
+    justify-content: space-between;
+}
+
+.play{
+    background-color: rgb(81, 173, 81);
+    color: white;
+    text-align: center;
+    width: 65px;
+    height: 45px;
+    border: none;
+    border-radius: 5px;
+}
+/*score*/
+.perform{
+    background-color: rgba(198, 203, 207, 0.603);
+    margin: 20px;
+    border-radius: 20px;
+}
+.records , .score{
+    margin: 10px;
+    color: white;
+}
+.box_time{
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+/*espace de jeu*/
+.box_game{
+    border: solid rgb(177, 177, 177);
+    width: 640px;
+    height: 25pc;
+    border-radius: 3%;
+    background-color: rgb(59, 12, 45);
+}
+
+/*enemeni*/
+.bot{
+    /* margin: 10px;*/ 
+    width: 45px;
+    height: 45px;position: 15px,34px;
+    background-color: rgb(55, 15, 73);
+    border-radius: 50%;
+    
+}
+
+/* message de fin de partie*/
+.End_game{
+
+    background-color: rgb(129, 199, 129);
+    text-align: center;
+    padding: 30px;
+    margin-top: 12.5pc;
+    margin-bottom: 12.5pc;
+    border-radius: 10px;
+}
+.game_over{
+    background-color: rgb(255, 68, 62);
+    text-align: center;
+    padding: 30px;
+    margin-top: 12.5pc;
+    margin-bottom: 12.5pc;
+    border-radius: 10px;
+}
+.replay{
+    background: rgba(228, 28, 28, 0.829);
+    color: white;
+    width: 95px;
+    padding: 10px;
+    border: solid 1px;
+    border-radius: 5px;
+}
+
+
+/* centre le jeux */
+#game{
+    display: flex;
+    justify-content: center;
+}
